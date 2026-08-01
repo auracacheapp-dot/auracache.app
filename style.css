@@ -1298,8 +1298,8 @@ h3,
 }
 /* Hero phone visual */
 .hero-phone-image {
-  width: min(100%, 355px);
-  max-width: 355px;
+  width: min(100%, 305px);
+  max-width: 305px;
   height: auto;
   margin: 0 auto;
   display: block;
