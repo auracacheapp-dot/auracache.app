@@ -2,21 +2,21 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
-<title>AuraCache - Now live on Product Hunt</title>
+<title>AuraCache - Save Links, Set Reminders & Stay Organized</title>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="AuraCache is live on Product Hunt. Save links, organize them into folders and categories, add reminders, manage shopping links, search previews, and revisit content at the right time." name="description"/>
+<meta content="Save links, organize everything, set smart reminders and never lose important content again." name="description"/>
 <meta content="AuraCache, save links, link organizer, bookmark manager, link reminders, read later app, productivity app, save articles, save videos, save product links" name="keywords"/>
 <meta content="index, follow" name="robots"/>
 <link href="https://auracache.app/" rel="canonical"/>
 <meta content="website" property="og:type"/>
 <meta content="AuraCache" property="og:site_name"/>
 <meta content="https://auracache.app/" property="og:url"/>
-<meta content="AuraCache - Now live on Product Hunt" property="og:title"/>
-<meta content="Never lose an important link again. Save, organize, remember, and revisit links from one focused Android app." property="og:description"/>
+<meta content="AuraCache - Save Links, Set Reminders & Stay Organized" property="og:title"/>
+<meta content="Save links, organize everything, set smart reminders and never lose important content again." property="og:description"/>
 <meta content="https://auracache.app/og-image.png" property="og:image"/>
 <meta content="summary_large_image" name="twitter:card"/>
-<meta content="AuraCache - Now live on Product Hunt" name="twitter:title"/>
-<meta content="Save links in one place and come back to them when you actually need them." name="twitter:description"/>
+<meta content="AuraCache - Save Links, Set Reminders & Stay Organized" name="twitter:title"/>
+<meta content="Save links, organize everything, set smart reminders and never lose important content again." name="twitter:description"/>
 <meta content="https://auracache.app/og-image.png" name="twitter:image"/>
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-YW6B66FDKB"></script>
 <script>
@@ -309,7 +309,6 @@
 
     .hero-image-shell img,
     .showcase-card img,
-    .launch-media img,
     .use-case-card img {
       width: 100%;
       height: auto;
@@ -755,6 +754,111 @@
         justify-self: stretch;
       }
     }
+
+.android-play-banner {
+  position: fixed;
+  left: max(12px, env(safe-area-inset-left));
+  right: max(12px, env(safe-area-inset-right));
+  bottom: max(12px, env(safe-area-inset-bottom));
+  z-index: 80;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 12px;
+  border: 1px solid rgba(255, 184, 0, 0.28);
+  border-radius: 18px;
+  background: rgba(13, 17, 24, 0.94);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.34);
+  backdrop-filter: blur(18px);
+}
+
+.android-play-banner[hidden] {
+  display: none;
+}
+
+.has-android-play-banner {
+  padding-bottom: calc(92px + env(safe-area-inset-bottom));
+}
+
+.android-play-banner-copy {
+  min-width: 0;
+  flex: 1 1 auto;
+  display: grid;
+  gap: 2px;
+}
+
+.android-play-banner-copy strong {
+  color: #ffffff;
+  font-size: 0.92rem;
+  line-height: 1.18;
+}
+
+.android-play-banner-copy span {
+  color: rgba(226, 232, 240, 0.74);
+  font-size: 0.78rem;
+  line-height: 1.25;
+}
+
+.android-play-banner-action {
+  flex: 0 0 auto;
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 12px;
+  border-radius: 999px;
+  color: #1b1400;
+  background: linear-gradient(135deg, #ffd24d, #ffae00);
+  font-size: 0.82rem;
+  font-weight: 800;
+  box-shadow: 0 10px 22px rgba(255, 184, 0, 0.26);
+  white-space: nowrap;
+}
+
+.android-play-banner-close {
+  flex: 0 0 auto;
+  width: 40px;
+  height: 40px;
+  border: 0;
+  border-radius: 999px;
+  color: rgba(255, 255, 255, 0.72);
+  background: rgba(255, 255, 255, 0.08);
+  font-size: 1.15rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+@media (min-width: 761px) {
+  .android-play-banner {
+    display: none !important;
+  }
+
+  .has-android-play-banner {
+    padding-bottom: 0;
+  }
+}
+
+@media (max-width: 360px) {
+  .android-play-banner {
+    gap: 8px;
+    padding: 10px;
+  }
+
+  .android-play-banner-action {
+    padding: 0 10px;
+    font-size: 0.76rem;
+  }
+
+  .android-play-banner-copy strong {
+    font-size: 0.84rem;
+  }
+
+  .android-play-banner-copy span {
+    font-size: 0.72rem;
+  }
+}
 </style>
 <style id="production-overrides">
   .hero h1,
@@ -809,7 +913,6 @@
 </a>
 <nav aria-label="Main navigation" class="nav-links">
 
-<a href="#launch">Launch</a>
 <a href="#features">Features</a>
 <a href="#app-preview">App Preview</a>
 <a href="#how-it-works">How It Works</a>
@@ -823,14 +926,13 @@
 <section class="hero">
 <div class="container hero-grid">
 <div data-reveal="left">
-<div class="eyebrow"><span class="eyebrow-dot"></span> Now live on Product Hunt</div>
+<div class="eyebrow"><span class="eyebrow-dot"></span> Save. Organize. Remember.</div>
 <h1>Never lose an important link again.</h1>
 <p class="hero-lead">Save links in one place, organize them into folders, and come back when you actually need them.</p>
 <div class="hero-actions">
-<a class="btn btn-primary" href="https://www.producthunt.com/products/auracache" rel="noopener noreferrer" target="_blank">Support on Product Hunt</a>
-<a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=com.auracache.app" rel="noopener noreferrer">Get on Google Play</a>
+<a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.auracache.app" rel="noopener noreferrer">Get on Google Play</a>
+<a class="btn btn-secondary" href="#features">Learn more</a>
 </div>
-<div class="hero-badge-row"><a class="product-hunt-badge" href="https://www.producthunt.com/products/auracache?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-auracache" target="_blank" rel="noopener noreferrer"><img alt="AuraCache - Save links. Remember them at the right time. | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1195230&amp;theme=light&amp;t=1784118143185"/></a></div>
 <div aria-label="AuraCache highlights" class="hero-proof">
 <span>Save from anywhere</span>
 <span>Organize by intent</span>
@@ -838,52 +940,10 @@
 </div>
 <p class="hero-note">Available for Android on Google Play. AuraCache supports English, Turkish, and Spanish.</p>
 </div>
-<div aria-label="AuraCache Product Hunt launch preview" class="hero-visual" data-reveal="right"><div class="hero-image-shell launch-hero-image"><img alt="AuraCache launch graphic showing the app home screen and link organization benefits" decoding="async" loading="eager" src="images/product-hunt-hero.png"/></div></div>
+<div aria-label="AuraCache app home screen preview" class="hero-visual" data-reveal="right"><img class="hero-phone-image" alt="AuraCache app home screen showing saved links and categories" decoding="async" loading="eager" src="images/home.png"/></div>
 </div>
 </section>
 
-<section class="section launch-section" id="launch">
-<div class="container">
-<div class="launch-panel" data-reveal="">
-<div class="section-header center launch-header">
-<div class="kicker">Product Hunt Launch</div>
-<h2>AuraCache is live on Product Hunt.</h2>
-<p>Support the launch, try AuraCache on Android, and see how the app helps saved links become useful again.</p>
-<div class="launch-actions">
-<a class="btn btn-primary" href="https://www.producthunt.com/products/auracache" rel="noopener noreferrer" target="_blank">Support on Product Hunt</a>
-<a class="btn btn-secondary" href="https://play.google.com/store/apps/details?id=com.auracache.app" rel="noopener noreferrer">Get on Google Play</a>
-</div>
-<div class="launch-badge-wrap"><a class="product-hunt-badge" href="https://www.producthunt.com/products/auracache?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-auracache" target="_blank" rel="noopener noreferrer"><img alt="AuraCache - Save links. Remember them at the right time. | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1195230&amp;theme=light&amp;t=1784118143185"/></a></div>
-</div>
-<div class="launch-story" aria-label="AuraCache launch visuals and short explanations">
-<article class="launch-story-item">
-<img alt="AuraCache Product Hunt launch hero: Never lose an important link again" src="images/product-hunt-hero.png" loading="lazy" decoding="async"/>
-<div><span>Launch</span><h3>Never lose an important link again.</h3><p>Save important links in one place and return when they matter.</p></div>
-</article>
-<article class="launch-story-item">
-<img alt="AuraCache comparison showing why saved links need reminders and organization" src="images/product-hunt-why.png" loading="lazy" decoding="async"/>
-<div><span>Why AuraCache</span><h3>Save. Organize. Remember.</h3><p>Replace scattered bookmarks, notes, and messages with one focused flow.</p></div>
-</article>
-<article class="launch-story-item">
-<img alt="AuraCache organizing saved links into folders and categories" src="images/product-hunt-organize.png" loading="lazy" decoding="async"/>
-<div><span>Organization</span><h3>Collections stay clear.</h3><p>Folders, categories, and search help every saved link stay findable.</p></div>
-</article>
-<article class="launch-story-item">
-<img alt="AuraCache reminders screen for revisiting saved links later" src="images/product-hunt-reminders.png" loading="lazy" decoding="async"/>
-<div><span>Reminders</span><h3>Come back at the right time.</h3><p>Create reminders for links you want to revisit later.</p></div>
-</article>
-<article class="launch-story-item">
-<img alt="AuraCache saving videos, articles, products, and recipes" src="images/product-hunt-content.png" loading="lazy" decoding="async"/>
-<div><span>Everyday Content</span><h3>Save more than bookmarks.</h3><p>Keep videos, articles, products, recipes, and useful pages together.</p></div>
-</article>
-<article class="launch-story-item">
-<img alt="AuraCache overview showing Home, Shop, Reminders, and Account screens" src="images/product-hunt-overview.png" loading="lazy" decoding="async"/>
-<div><span>Product Flow</span><h3>Home, Shop, Reminders, Account.</h3><p>The main screens work together for saving, shopping links, reminders, and settings.</p></div>
-</article>
-</div>
-</div>
-</div>
-</section>
 <section class="section section-soft">
 <div class="container">
 <div class="problem-card" data-reveal="">
@@ -955,7 +1015,7 @@
 <h2>One focused place for the links you save.</h2>
 <p>Home, reminders, shopping, and profile controls are designed around a consistent, easy-to-scan experience.</p>
 </div>
-<div class="showcase-grid"><article class="showcase-card showcase-card-wide" data-reveal=""><img alt="AuraCache overview showing Home, Shop, Reminders, and Account screens" decoding="async" loading="lazy" src="images/product-hunt-overview.png"/><div class="showcase-card-body"><h3>Home, Shop, Reminders, and Account in one focused flow.</h3><p>Save content, organize shopping links, return with reminders, and manage app preferences from one consistent interface.</p></div></article></div>
+<div class="showcase-grid"><article class="showcase-card showcase-card-wide" data-reveal=""><img alt="AuraCache overview showing Home, Shop, Reminders, and Account screens" decoding="async" loading="lazy" src="images/auracache-app-showcase.png"/><div class="showcase-card-body"><h3>Home, Shop, Reminders, and Account in one focused flow.</h3><p>Save content, organize shopping links, return with reminders, and manage app preferences from one consistent interface.</p></div></article></div>
 </div>
 </section>
 <section class="section section-white" id="features">
@@ -1171,10 +1231,8 @@
 <div>
 <div class="footer-title">Product</div>
 <div class="footer-links">
-<a href="https://www.producthunt.com/products/auracache" rel="noopener noreferrer" target="_blank">Product Hunt</a>
 <a href="https://play.google.com/store/apps/details?id=com.auracache.app" rel="noopener noreferrer">Google Play</a>
 
-<a href="#launch">Launch</a>
 <a href="#features">Features</a>
 <a href="#app-preview">App Preview</a>
 <a href="#how-it-works">How It Works</a>
@@ -1202,7 +1260,57 @@
       </div>
 </div>
 </footer>
+<div class="android-play-banner" id="androidPlayBanner" hidden aria-label="Download AuraCache for Android">
+<div class="android-play-banner-copy">
+<strong>Get AuraCache for Android</strong>
+<span>Download it free on Google Play</span>
+</div>
+<a class="android-play-banner-action" href="https://play.google.com/store/apps/details?id=com.auracache.app" rel="noopener noreferrer">Google Play</a>
+<button class="android-play-banner-close" type="button" aria-label="Close Android download banner">&times;</button>
+</div>
 <script>
+    (function () {
+      var banner = document.getElementById('androidPlayBanner');
+      if (!banner) return;
+
+      var dismissKey = 'auracache_android_play_banner_dismissed_at_v1';
+      var dismissWindowMs = 30 * 24 * 60 * 60 * 1000;
+      var userAgent = navigator.userAgent || navigator.vendor || '';
+      var isAndroid = /Android/i.test(userAgent);
+      var isAppleMobile = /iPhone|iPad|iPod/i.test(userAgent);
+      var isMobileWidth = window.matchMedia
+        ? window.matchMedia('(max-width: 760px)').matches
+        : window.innerWidth <= 760;
+
+      var wasRecentlyDismissed = function () {
+        try {
+          var raw = window.localStorage.getItem(dismissKey);
+          var dismissedAt = raw ? Number(raw) : 0;
+          return dismissedAt > 0 && Date.now() - dismissedAt < dismissWindowMs;
+        } catch (_) {
+          return false;
+        }
+      };
+
+      var setBannerVisible = function (visible) {
+        banner.hidden = !visible;
+        document.body.classList.toggle('has-android-play-banner', visible);
+      };
+
+      if (isAndroid && !isAppleMobile && isMobileWidth && !wasRecentlyDismissed()) {
+        setBannerVisible(true);
+      }
+
+      var closeButton = banner.querySelector('.android-play-banner-close');
+      if (closeButton) {
+        closeButton.addEventListener('click', function () {
+          try {
+            window.localStorage.setItem(dismissKey, String(Date.now()));
+          } catch (_) {}
+          setBannerVisible(false);
+        });
+      }
+    })();
     (function () {
       var revealItems = document.querySelectorAll('[data-reveal]');
 
