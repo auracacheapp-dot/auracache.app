@@ -2,21 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://auracache.app/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/"/>
   </url>
   <url>
     <loc>https://auracache.app/tr/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/"/>
   </url>
   <url>
     <loc>https://auracache.app/es/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/"/>
@@ -83,5 +83,110 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/delete-account/"/>
     <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/delete-account/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/delete-account/"/>
+  </url>
+  <url>
+    <loc>https://auracache.app/guides/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/guides/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/rehber/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/guias/"/>
+  </url>
+  <url>
+    <loc>https://auracache.app/tr/rehber/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/guides/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/rehber/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/guias/"/>
+  </url>
+  <url>
+    <loc>https://auracache.app/es/guias/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/guides/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/rehber/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/guias/"/>
+  </url>
+  <url>
+    <loc>https://auracache.app/guides/link-reminders/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/guides/link-reminders/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/rehber/linke-hatirlatma-kurma/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/guias/recordatorios-para-enlaces/"/>
+  </url>
+  <url>
+    <loc>https://auracache.app/tr/rehber/linke-hatirlatma-kurma/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/guides/link-reminders/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/rehber/linke-hatirlatma-kurma/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/guias/recordatorios-para-enlaces/"/>
+  </url>
+  <url>
+    <loc>https://auracache.app/es/guias/recordatorios-para-enlaces/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/guides/link-reminders/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/rehber/linke-hatirlatma-kurma/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/guias/recordatorios-para-enlaces/"/>
+  </url>
+  <url>
+    <loc>https://auracache.app/guides/save-product-links/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/guides/save-product-links/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/rehber/urun-linklerini-kaydetme/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/guias/guardar-enlaces-de-productos/"/>
+  </url>
+  <url>
+    <loc>https://auracache.app/tr/rehber/urun-linklerini-kaydetme/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/guides/save-product-links/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/rehber/urun-linklerini-kaydetme/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/guias/guardar-enlaces-de-productos/"/>
+  </url>
+  <url>
+    <loc>https://auracache.app/es/guias/guardar-enlaces-de-productos/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/guides/save-product-links/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/rehber/urun-linklerini-kaydetme/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/guias/guardar-enlaces-de-productos/"/>
+  </url>
+  <url>
+    <loc>https://auracache.app/guides/save-videos-and-recipes/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/guides/save-videos-and-recipes/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/rehber/video-ve-tarif-kaydetme/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/guias/guardar-videos-y-recetas/"/>
+  </url>
+  <url>
+    <loc>https://auracache.app/tr/rehber/video-ve-tarif-kaydetme/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/guides/save-videos-and-recipes/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/rehber/video-ve-tarif-kaydetme/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/guias/guardar-videos-y-recetas/"/>
+  </url>
+  <url>
+    <loc>https://auracache.app/es/guias/guardar-videos-y-recetas/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/guides/save-videos-and-recipes/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/rehber/video-ve-tarif-kaydetme/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/guias/guardar-videos-y-recetas/"/>
+  </url>
+  <url>
+    <loc>https://auracache.app/guides/import-bookmarks/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/guides/import-bookmarks/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/rehber/yer-imi-aktarma/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/guias/importar-marcadores/"/>
+  </url>
+  <url>
+    <loc>https://auracache.app/tr/rehber/yer-imi-aktarma/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/guides/import-bookmarks/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/rehber/yer-imi-aktarma/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/guias/importar-marcadores/"/>
+  </url>
+  <url>
+    <loc>https://auracache.app/es/guias/importar-marcadores/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/guides/import-bookmarks/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/rehber/yer-imi-aktarma/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/guias/importar-marcadores/"/>
   </url>
 </urlset>
