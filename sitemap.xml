@@ -23,14 +23,65 @@
   </url>
   <url>
     <loc>https://auracache.app/privacy.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://auracache.app/tr/privacy.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/privacy.html"/>
+  </url>
+  <url>
+    <loc>https://auracache.app/es/privacy.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/privacy.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/privacy.html"/>
   </url>
   <url>
     <loc>https://auracache.app/terms.html</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/terms.html"/>
+  </url>
+  <url>
+    <loc>https://auracache.app/tr/terms.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/terms.html"/>
+  </url>
+  <url>
+    <loc>https://auracache.app/es/terms.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/terms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/terms.html"/>
   </url>
   <url>
     <loc>https://auracache.app/delete-account/</loc>
     <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/delete-account/"/>
+  </url>
+  <url>
+    <loc>https://auracache.app/tr/delete-account/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/delete-account/"/>
+  </url>
+  <url>
+    <loc>https://auracache.app/es/delete-account/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://auracache.app/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://auracache.app/tr/delete-account/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://auracache.app/es/delete-account/"/>
   </url>
 </urlset>
